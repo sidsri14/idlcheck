@@ -1,0 +1,25 @@
+{
+  "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+  "metadata": { "name": "vault", "version": "0.1.0", "spec": "0.1.0" },
+  "instructions": [
+    {
+      "name": "deposit",
+      "accounts": [
+        { "name": "payer", "isMut": true, "isSigner": true },
+        { "name": "vault", "isMut": true, "isSigner": false }
+      ],
+      "args": [{ "name": "amount", "type": "u64" }],
+      "docs": ["Move tokens from the payer into the vault."]
+    },
+    {
+      "name": "withdraw",
+      "accounts": [
+        { "name": "authority", "isMut": false, "isSigner": true },
+        { "name": "vault", "isMut": true, "isSigner": false }
+      ],
+      "args": [{ "name": "amount", "type": "u64" }],
+      "docs": ["Return tokens to the depositor named on the vault."]
+    }
+  ],
+  "errors": [{ "code": 6000, "msg": "Insufficient funds" }]
+}

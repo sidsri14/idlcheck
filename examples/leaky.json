@@ -1,0 +1,28 @@
+{
+  "address": "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnS",
+  "metadata": { "name": "leaky", "version": "0.1.0" },
+  "instructions": [
+    {
+      "name": "sweep",
+      "accounts": [
+        { "name": "vault", "isMut": true, "isSigner": false },
+        { "name": "dest", "isMut": true, "isSigner": false }
+      ],
+      "args": [{ "name": "amount", "type": "u64" }],
+      "docs": ["Move everything out."]
+    },
+    {
+      "name": "set_admin",
+      "accounts": [{ "name": "admin", "isMut": false, "isSigner": false }],
+      "args": [{ "name": "who", "type": "pubkey" }],
+      "docs": []
+    },
+    {
+      "name": "sweep",
+      "accounts": [{ "name": "vault", "isMut": true, "isSigner": false }],
+      "args": [],
+      "docs": []
+    }
+  ],
+  "errors": []
+}

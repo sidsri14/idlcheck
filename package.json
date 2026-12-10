@@ -1,0 +1,33 @@
+{
+  "name": "idlcheck",
+  "version": "0.1.0",
+  "description": "Lint Solana Anchor IDL files: missing program address, duplicate instructions, authority accounts that need no signature, unguarded vault mutations",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "idlcheck": "bin/idlcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "solana",
+    "anchor",
+    "idl",
+    "smart-contracts",
+    "web3",
+    "linter",
+    "security"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
